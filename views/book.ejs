@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <%- include("temp/head", { title: "Standard | Bookmarklet" }) %>
+
+    <style>
+        .a {
+            padding: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--accent-primary);
+            color: var(--background-primary);
+            border-radius: 8px;
+            width: fit-content;
+            transition: 0.2s;
+
+        }
+
+        .a:hover {
+            background: var(--accent-primary-hover);
+            color: var(--background-primary);
+        }
+        
+        .a:focus ion-icon {
+            background: none;
+        }
+
+        main {
+            padding: 0 64px 20px 64px;
+        }
+    </style>
+</head>
+<body>
+    <%- include("temp/nav") %>
+
+    <main>
+        <%- include("temp/side", { sel: 0 }) %>
+
+        <div class="main">
+            <h1>Bookmarklet</h1>
+            <p>Easily check out your friends' stats with the bookmarklet!</p>
+            <p>Just <strong>drag</strong> the button below to your bookmarks/<strong>bookmark</strong> the link!</p>
+            <a class="a" href="javascript:(()=>{const%20el%3Ddocument.querySelector(%22%5Btitle%3Dcycles%5D%22)%2Ccss%3D%22iframe%7Bdisplay%3Ablock%3Bwidth%3A300px%3Bheight%3A250px%3Bborder%3Anone%3B%7D%22%3Bif(%22%40%22!%3Dlocation.pathname%5B1%5D)alert(%22Please%20go%20to%20a%20profile%20like%20replit.com%2F%40Coder100!%22)%3Belse%7Blet%20e%3Dlocation.pathname.replace(%2F%5C%2F%40(.%2B%3F)%5C%2F%3F%24%2F%2C%22%241%22)%3Bdocument.querySelector(%22.standardiframe%22)%7C%7C(document.querySelector(%22%5Btitle%3Dcycles%5D%22).innerHTML%2B%3D%60%3Cstyle%3E%24%7Bcss%7D%3C%2Fstyle%3E%20%3Ciframe%20src%3D%22https%3A%2F%2Fmade-with-replit-standard-type.coder100.repl.co%2Fuser%2F%24%7Be%7D%3Fmini%3D1%22%20class%3D%22standardiframe%22%3E%60)%7D})();"><ion-icon name="link-outline"></ion-icon>Standard</a>
+        </div>
+    </main>
+
+    <%- include("temp/foot") %>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <%- include("temp/head", { title: "Standard | About" }) %>
+</head>
+<body>
+    <%- include("temp/nav") %>
+
+    <main class="about">
+        <%- include("temp/side", { sel: 0 }) %>
+
+        <div class="main">
+            <h1>About</h1>
+            <p><a href="https://replit.com/@Coder100" target="_blank">Coder100</a> and <a href="https://replit.com/@Bookie0" target="_blank">Bookie0</a> (Clément Rozé) created Standard for the<a href="https://madewith.replit.com" target="_blank">Made with Replit</a>jam! Special thanks to <a href="https://replit.com/@19wintersp" target="_blank">19wintersp</a> for suggesting an improved formula for calculating the WPM, and <a href="https://replit.com/@unnospid" target="_blank">unnospid</a> for designing and hacking the dark mode theme! Standard would not be the same without you guys!</p>
+            <p>About a week prior, we were discussing about creating a typing game, and a tiny prototype was made. This was called <a href="https://github.com/cursorweb/typercut" target="_blank">Typercut</a>. Of course, the jam was released, and we started preparing for that instead. Bookie designed the website, and I added the backend. Some of the typing client code was used to create Standard, however most of the development was made during the jam, as there were quite some bugs, and it wasn't very responsive. Not to mention all the backend that was required to be built for Standard to be multiplayer! This project was quite a grind, and I think the result was worth it.</p>
+            <p>The backend was built entirely on nodejs using modules on a nix repl! The database is stored with replit db. As it got more popular, things became slow, so we had to cache the data with a pretty elegant solution. All of the code was written in replit, even the bookmarklet! The <a href="https://www.youtube.com/watch?v=p72eXIlBlwA" target="_blank">video recording</a> was done by me, and I edited in shotcut!</p>
+            <p>We hope you enjoy Standard!</p>
+        </div>
+    </main>
+
+    <%- include("temp/foot") %>
+</body>
+</html>
